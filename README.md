@@ -121,12 +121,7 @@ The API is fully documented via Swagger. Once the backend is running, visit: `ht
 ---
 
 ## 👤 Author
-**[Pessi Hineman]**  
+Pessi Hineman
 *Full Stack Developer | .NET & React Specialist*
-
-- 📧 Email: [Your Email]
-- 💼 LinkedIn: [Your LinkedIn Profile]
-- 🌐 Portfolio: [Your Portfolio Link]
-
 ---
 *This project is part of my professional portfolio, demonstrating the ability to build and deploy modern web applications from scratch.*
