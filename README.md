@@ -17,17 +17,17 @@ The application is built on a decoupled, micro-service ready architecture, ensur
 ### 🧩 Architecture Diagram
 ```mermaid
 graph LR
-    subgraph Client_Tier [Client Tier (React)]
+    subgraph Client_Tier ["Client Tier (React)"]
         A[React UI] --> B[Axios Service Layer]
         B --> C[HTTP Interceptors]
     end
 
-    subgraph API_Tier [API Tier (.NET 8)]
+    subgraph API_Tier ["API Tier (.NET 8)"]
         D[Minimal API Endpoints] --> E[Entity Framework Core]
         E --> F[Repository Pattern / DbContext]
     end
 
-    subgraph Data_Tier [Data Tier]
+    subgraph Data_Tier ["Data Tier"]
         G[(MySQL Database)]
     end
 
